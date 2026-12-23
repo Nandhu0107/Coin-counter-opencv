@@ -15,8 +15,8 @@ On the development test image, the script reported **93 objects**. That image is
 ## Getting Started
 
 ```bash
-git clone https://github.com/Nandhu0107/coin-counter-opencv.git
-cd coin-counter-opencv
+git clone https://github.com/Nandhu0107/Coin-counter-opencv.git
+cd Coin-counter-opencv
 python -m venv .venv
 ```
 
